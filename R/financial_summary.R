@@ -28,3 +28,5 @@ financial_summary <- function(data){
     top_expenses = top_expenses
   )
 }
+
+fake_data001 <- data.frame(amount = c(15,45,-15,2))
